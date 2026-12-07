@@ -1,0 +1,23 @@
+{
+  "app": {
+    "title": "Flutter Rule Example"
+  },
+  "home": {
+    "title": "Home",
+    "placeholderTitle": "Welcome Home",
+    "placeholderSubtitle": "Your Clean Architecture boilerplate is ready."
+  },
+  "login": {
+    "title": "Sign In",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "submitButton": "Sign In"
+  },
+  "errors": {
+    "network": "Network error. Please check your connection and try again.",
+    "api": "Server error ($statusCode). Please try again later.",
+    "validation": "Please check your input and try again.",
+    "authRevoked": "Your session has expired. Please sign in again.",
+    "unknown": "Something went wrong. Please try again."
+  }
+}
