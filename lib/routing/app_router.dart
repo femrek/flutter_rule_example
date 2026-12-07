@@ -16,5 +16,11 @@ class AppRouter extends RootStackRouter {
   List<AutoRoute> get routes => [
     AutoRoute(page: HomeRoute.page, initial: true),
     AutoRoute(page: LoginRoute.page),
+    AutoRoute(page: PostsRoute.page),
+    AutoRoute(page: CommentsRoute.page),
+    AutoRoute(page: AlbumsRoute.page),
+    AutoRoute(page: PhotosRoute.page),
+    AutoRoute(page: TodosRoute.page),
+    AutoRoute(page: UsersRoute.page),
   ];
 }

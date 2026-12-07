@@ -6,5 +6,6 @@ abstract final class AppSpacing {
   static const double lg = 24;
   static const double xl = 32;
   static const double iconLg = 64;
+  static const double thumbnail = 56;
   static const double minTapTarget = 48;
 }

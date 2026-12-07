@@ -5,13 +5,63 @@
   "home": {
     "title": "Home",
     "placeholderTitle": "Welcome Home",
-    "placeholderSubtitle": "Your Clean Architecture boilerplate is ready."
+    "placeholderSubtitle": "Explore JSONPlaceholder resources below.",
+    "resources": {
+      "posts": "Posts",
+      "postsSubtitle": "/posts",
+      "comments": "Comments",
+      "commentsSubtitle": "/comments",
+      "albums": "Albums",
+      "albumsSubtitle": "/albums",
+      "photos": "Photos",
+      "photosSubtitle": "/photos",
+      "todos": "Todos",
+      "todosSubtitle": "/todos",
+      "users": "Users",
+      "usersSubtitle": "/users"
+    }
   },
   "login": {
     "title": "Sign In",
     "emailLabel": "Email",
     "passwordLabel": "Password",
     "submitButton": "Sign In"
+  },
+  "pagination": {
+    "retry": "Retry",
+    "emptyList": "No items found.",
+    "loadMoreError": "Could not load more items.",
+    "endOfList": "You've reached the end."
+  },
+  "posts": {
+    "title": "Posts",
+    "meta": "Post #$id · User #$userId"
+  },
+  "comments": {
+    "title": "Comments",
+    "meta": "Post #$postId · $email"
+  },
+  "albums": {
+    "title": "Albums",
+    "meta": "Album #$id · User #$userId",
+    "iconSemanticLabel": "Album"
+  },
+  "photos": {
+    "title": "Photos",
+    "meta": "Photo #$id · Album #$albumId",
+    "thumbnailSemanticLabel": "Photo thumbnail for $title",
+    "brokenImageSemanticLabel": "Image unavailable"
+  },
+  "todos": {
+    "title": "Todos",
+    "meta": "Todo #$id · User #$userId",
+    "completed": "Completed",
+    "pending": "Pending"
+  },
+  "users": {
+    "title": "Users",
+    "username": "@$username",
+    "details": "$email · $city · $company"
   },
   "errors": {
     "network": "Network error. Please check your connection and try again.",
